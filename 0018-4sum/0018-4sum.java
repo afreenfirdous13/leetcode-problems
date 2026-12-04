@@ -26,7 +26,7 @@ class Solution {
 
                 while (left < right) {
 
-                    long sum = (long) nums[i] + nums[j]
+                    long sum = (long)nums[i] + nums[j]
                              + nums[left] + nums[right];
 
                     if (sum == target) {
