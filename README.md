@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0344-reverse-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3894-traffic-signal-color](https://github.com/afreenfirdous13/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0268-missing-number) |
+| [3894-traffic-signal-color](https://github.com/afreenfirdous13/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0054-spiral-matrix](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/afreenfirdous13/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
