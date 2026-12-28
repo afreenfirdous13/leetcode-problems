@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0485-max-consecutive-ones) |
+| [0860-lemonade-change](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [0860-lemonade-change](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |
