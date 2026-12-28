@@ -1,25 +1,29 @@
 
-        class Solution {
-
+class Solution {
     public boolean isPalindrome(String s) {
-         s = s.toLowerCase().replaceAll("[^a-z0-9]", "");
-        return check(s, 0, s.length() - 1);
-    }
 
-    public boolean check(String s, int start, int end) {
+        int left = 0;
+        int right = s.length() - 1;
 
-        // Base Case
-        if (start >= end) {
-            return true;
+        while (left < right) {
+
+            while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
+                left++;
+            }
+            while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {
+                right--;
+            }
+            if (Character.toLowerCase(s.charAt(left)) !=
+                Character.toLowerCase(s.charAt(right))) {
+                return false;
+            }
+
+            left++;
+            right--;
         }
 
-        // If characters are not equal
-        if (s.charAt(start) != s.charAt(end)) {
-            return false;
-        }
-
-        // Recursive Call
-        return check(s, start + 1, end - 1);
+        return true;
     }
 }
+
     
