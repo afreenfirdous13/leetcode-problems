@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0344-reverse-string) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -148,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
