@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Math
 |  |
 | ------- |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0054-spiral-matrix](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3894-traffic-signal-color](https://github.com/afreenfirdous13/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
@@ -142,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
