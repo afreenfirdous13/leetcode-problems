@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
+| [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
 ## Array
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0860-lemonade-change](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/afreenfirdous13/leetcode-problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -130,9 +132,14 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0860-lemonade-change](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
+| [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 ## Timsort
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/afreenfirdous13/leetcode-problems/tree/master/0881-boats-to-save-people) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/afreenfirdous13/leetcode-problems/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
